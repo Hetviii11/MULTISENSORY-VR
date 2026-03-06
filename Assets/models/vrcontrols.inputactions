@@ -1,0 +1,34 @@
+{
+    "name": "vrcontrols",
+    "maps": [
+        {
+            "name": "player",
+            "id": "373c202b-7cab-4655-8129-35fa3a22cec1",
+            "actions": [
+                {
+                    "name": "WheelRotation.cs",
+                    "type": "Value",
+                    "id": "5a3b7a4e-71b2-4cec-84b8-11e9d5fb6dc5",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "bd8d94c8-b06b-411d-961c-1ba3683e270d",
+                    "path": "<XRController>{RightHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "WheelRotation.cs",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
